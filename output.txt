@@ -1,0 +1,9 @@
+1.Add 2.Remove 3.View 4.Search 5.Issue 6.Return 7.Exit
+Choice: 3
+1 | Effective Java by Joshua Bloch | Available
+2 | Clean Code by Robert Martin | Available
+3 | Head First Java by Kathy Sierra | Available
+Choice: 5 Book ID: 1
+Book issued!
+Choice: 6 Book ID: 1
+Book returned!
